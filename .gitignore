@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend[0-9]*
+*.glb
+*.gltf
+*.abc
+*.zip
+*.mp4
+*.log
+.env
+.DS_Store
+Thumbs.db
