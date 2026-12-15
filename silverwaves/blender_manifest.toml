@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "silverwaves"
+version = "1.0.0"
+name = "Silver Waves"
+tagline = "Reconstruct editable Hair 26 curves from the original wavy GLB"
+maintainer = "Silver Waves"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Import-Export", "Object"]
+[permissions]
+files = "Read the selected hair and optional paired character GLBs"
+[build]
+paths_exclude_pattern = ["__pycache__/", "/*.zip", ".*", "*.pyc"]
